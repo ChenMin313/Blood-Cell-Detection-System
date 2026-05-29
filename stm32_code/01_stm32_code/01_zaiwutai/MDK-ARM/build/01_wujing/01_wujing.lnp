@@ -1,0 +1,24 @@
+--cpu Cortex-M3 --library_type=microlib --scatter "d:/BaiduSyncdisk/01_project/01_wangshouyu/02_legoscope/03_software/01_stm32_code/01_wujing/MDK-ARM/build/01_wujing/01_wujing.sct" --strict --summary_stderr --info summarysizes --map --xref --callgraph --symbols --info sizes --info totals --info unused --info veneers
+--list .\build\01_wujing\01_wujing.map
+.\build\01_wujing\__\Core\Src\gpio.o
+.\build\01_wujing\__\Core\Src\main.o
+.\build\01_wujing\__\Core\Src\motor.o
+.\build\01_wujing\__\Core\Src\stm32f1xx_hal_msp.o
+.\build\01_wujing\__\Core\Src\stm32f1xx_it.o
+.\build\01_wujing\__\Core\Src\system_stm32f1xx.o
+.\build\01_wujing\__\Core\Src\usart.o
+.\build\01_wujing\__\Drivers\STM32F1xx_HAL_Driver\Src\stm32f1xx_hal.o
+.\build\01_wujing\__\Drivers\STM32F1xx_HAL_Driver\Src\stm32f1xx_hal_cortex.o
+.\build\01_wujing\__\Drivers\STM32F1xx_HAL_Driver\Src\stm32f1xx_hal_dma.o
+.\build\01_wujing\__\Drivers\STM32F1xx_HAL_Driver\Src\stm32f1xx_hal_exti.o
+.\build\01_wujing\__\Drivers\STM32F1xx_HAL_Driver\Src\stm32f1xx_hal_flash.o
+.\build\01_wujing\__\Drivers\STM32F1xx_HAL_Driver\Src\stm32f1xx_hal_flash_ex.o
+.\build\01_wujing\__\Drivers\STM32F1xx_HAL_Driver\Src\stm32f1xx_hal_gpio.o
+.\build\01_wujing\__\Drivers\STM32F1xx_HAL_Driver\Src\stm32f1xx_hal_gpio_ex.o
+.\build\01_wujing\__\Drivers\STM32F1xx_HAL_Driver\Src\stm32f1xx_hal_pwr.o
+.\build\01_wujing\__\Drivers\STM32F1xx_HAL_Driver\Src\stm32f1xx_hal_rcc.o
+.\build\01_wujing\__\Drivers\STM32F1xx_HAL_Driver\Src\stm32f1xx_hal_rcc_ex.o
+.\build\01_wujing\__\Drivers\STM32F1xx_HAL_Driver\Src\stm32f1xx_hal_tim.o
+.\build\01_wujing\__\Drivers\STM32F1xx_HAL_Driver\Src\stm32f1xx_hal_tim_ex.o
+.\build\01_wujing\__\Drivers\STM32F1xx_HAL_Driver\Src\stm32f1xx_hal_uart.o
+.\build\01_wujing\startup_stm32f103xb.o -o .\build\01_wujing\01_wujing.axf

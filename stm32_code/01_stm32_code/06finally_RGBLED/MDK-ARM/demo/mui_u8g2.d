@@ -1,0 +1,10 @@
+demo\mui_u8g2.o: ..\thirtylib\u8g2\csrc\mui_u8g2.c
+demo\mui_u8g2.o: ..\thirtylib\u8g2\csrc\mui.h
+demo\mui_u8g2.o: C:\Software\Keil_v5\ARM\ARMCC\Bin\..\include\stddef.h
+demo\mui_u8g2.o: C:\Software\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+demo\mui_u8g2.o: C:\Software\Keil_v5\ARM\ARMCC\Bin\..\include\string.h
+demo\mui_u8g2.o: ..\thirtylib\u8g2\csrc\u8g2.h
+demo\mui_u8g2.o: ..\thirtylib\u8g2\csrc\u8x8.h
+demo\mui_u8g2.o: C:\Software\Keil_v5\ARM\ARMCC\Bin\..\include\stdarg.h
+demo\mui_u8g2.o: C:\Software\Keil_v5\ARM\ARMCC\Bin\..\include\limits.h
+demo\mui_u8g2.o: ..\thirtylib\u8g2\csrc\mui_u8g2.h

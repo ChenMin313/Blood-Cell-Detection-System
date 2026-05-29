@@ -1,0 +1,15 @@
+{
+    "folders": [
+        {
+            "path": "."
+        }
+    ],
+    "settings": {
+        "files.associations": {
+            "motor.h": "c",
+            "main.h": "c",
+            "gpio.h": "c"
+        }
+    },
+    "extensions": {}
+}

@@ -1,0 +1,23 @@
+# 智能血细胞检测系统设计 - 依赖列表
+# 基础运行依赖（界面 + fallback 检测）
+
+PyQt6>=6.5
+opencv-python>=4.5
+numpy>=1.24
+Pillow>=9.0
+matplotlib>=3.5
+pandas>=1.5
+scikit-image>=0.19
+tifffile>=2023.0
+pyserial>=3.5
+
+# Excel 导出（可选）
+openpyxl>=3.0
+
+# 打包工具（开发/部署使用）
+pyinstaller>=6.0
+
+# ── 真实模型推理可选依赖 ──
+# torch>=2.0
+# ultralytics>=8.0
+# onnxruntime>=1.15

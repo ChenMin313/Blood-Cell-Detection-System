@@ -1,0 +1,6 @@
+r
+halt
+loadfile "d:\BaiduSyncdisk\01_project\01_wangshouyu\02_legoscope\03_software\01_stm32_code\01_wujing\MDK-ARM\build\01_wujing\01_wujing.hex"
+r
+go
+exit
